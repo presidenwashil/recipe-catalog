@@ -1,0 +1,270 @@
+<resources>
+    <string name="app_name">Recipe Catalog</string>
+
+    <string name="title_recipe_list">Daftar Resep</string>
+    <string name="title_recipe_detail">Detail Resep</string>
+    <string name="label_ingredients">Bahan-bahan</string>
+    <string name="label_steps">Cara Memasak</string>
+    <string name="action_share">Bagikan Resep</string>
+    <string name="recipe_name">Nama Resep</string>
+    <string name="recipe_description">Deskripsi Resep</string>
+
+    <string name="about_name">Raihan Presiden Washil</string>
+    <string name="about_email">raihanpresiden2003@gmail.com</string>
+
+    <string-array name="data_name">
+        <item>Parfait Cake</item>
+        <item>Spaghetti Carbonara</item>
+        <item>Kari Ayam</item>
+        <item>Rendang Sapi</item>
+        <item>Gado-Gado</item>
+        <item>Nasi Goreng</item>
+        <item>Soto Ayam</item>
+        <item>Kue Coklat Chip</item>
+        <item>Pancake</item>
+        <item>Roti Panggang Alpukat</item>
+    </string-array>
+
+    <string-array name="data_description">
+        <item>Kue berlapis dengan krim lembut dan topping buah.</item>
+        <item>Pasta Italia klasik dengan saus telur, keju, dan pancetta.</item>
+        <item>Kari ayam yang kaya rempah dengan kuah santan kental.</item>
+        <item>Daging sapi yang dimasak perlahan dengan rempah-rempah khas Minang.</item>
+        <item>Salad sayuran Indonesia dengan saus kacang yang lezat.</item>
+        <item>Nasi yang digoreng dengan bumbu khas dan berbagai pelengkap.</item>
+        <item>Sup ayam bening dengan kunyit, bihun, dan suwiran ayam.</item>
+        <item>Kue kering klasik dengan potongan coklat yang melimpah.</item>
+        <item>Sarapan klasik yang lembut dan disajikan dengan sirup maple.</item>
+        <item>Roti gandum panggang dengan alpukat tumbuk dan telur.</item>
+    </string-array>
+
+    <string-array name="data_photo">
+        <item>https://images.unsplash.com/photo-1627308595171-d1b5d67129c4?q=80&amp;w=435&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&amp;w=1887&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&amp;w=1974&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1620700668269-d3ad2a88f27e?q=80&amp;w=387&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1670518044668-8cb87fc467da?q=80&amp;w=870&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1603133872878-684f208fb84b?q=80&amp;w=725&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1677029969063-23ecbb98d0af?q=80&amp;w=387&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1641452439788-96f6fc99ed05?q=80&amp;w=870&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.1.0&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1528207776546-365bb710ee93?q=80&amp;w=2070&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+        <item>https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&amp;w=2070&amp;auto=format&amp;fit=crop&amp;ixlib=rb-4.0.3&amp;ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D</item>
+    </string-array>
+
+    <string-array name="data_ingredients">
+        <item>
+            Tepung terigu
+
+Telur
+
+Gula
+
+Krim kocok
+
+Buah segar
+        </item>
+        <item>
+            Spaghetti
+
+Telur
+
+Keju Pecorino Romano
+
+Pancetta atau guanciale
+
+Lada hitam
+        </item>
+        <item>
+            Daging ayam
+
+Santan
+
+Bumbu kari instan
+
+Kentang
+
+Daun salam &amp; serai
+        </item>
+        <item>
+            Daging sapi
+
+Santan kental
+
+Bumbu rendang
+
+Daun kunyit &amp; daun jeruk
+
+Asam kandis
+        </item>
+        <item>
+            Lontong
+
+Tahu &amp; tempe
+
+Sayuran (kangkung, tauge, kacang panjang)
+
+Saus kacang
+
+Kerupuk
+        </item>
+        <item>
+            Nasi putih
+
+Kecap manis
+
+Bawang merah &amp; putih
+
+Telur
+
+Acar &amp; kerupuk
+        </item>
+        <item>
+            Ayam kampung
+
+Bihun
+
+Kunyit &amp; jahe
+
+Seledri &amp; bawang goreng
+
+Jeruk nipis
+        </item>
+        <item>
+            Tepung terigu
+
+Mentega
+
+Gula palem
+
+Telur
+
+Chocolate chips
+        </item>
+        <item>
+            Tepung terigu
+
+Susu
+
+Telur
+
+Baking powder
+
+Sirup maple
+        </item>
+        <item>
+            Roti gandum
+
+Alpukat matang
+
+Telur
+
+Garam &amp; lada
+
+Chili flakes
+        </item>
+    </string-array>
+
+    <string-array name="data_steps">
+        <item>
+            Campur semua bahan kering.
+
+Tambahkan telur dan aduk rata.
+
+Panggang hingga matang.
+
+Hias dengan krim dan buah.
+        </item>
+        <item>
+            Rebus spaghetti hingga al dente.
+
+Tumis pancetta hingga renyah.
+
+Kocok telur, keju, dan lada hitam.
+
+Campurkan semua bahan selagi pasta panas.
+        </item>
+        <item>
+            Tumis bumbu kari hingga harum.
+
+Masukkan ayam dan kentang, aduk rata.
+
+Tuang santan dan masak hingga matang.
+
+Sajikan dengan daun salam dan serai.
+        </item>
+        <item>
+            Rebus daging sapi dengan bumbu hingga empuk.
+
+Tuang santan kental, masak dengan api kecil.
+
+Aduk perlahan hingga santan mengering dan mengeluarkan minyak.
+
+Masak hingga rendang kering dan berwarna gelap.
+        </item>
+        <item>
+            Rebus sayuran dan tiriskan.
+
+Goreng tahu dan tempe.
+
+Tata lontong, sayuran, tahu, dan tempe di piring.
+
+Siram dengan saus kacang dan taburi kerupuk.
+        </item>
+        <item>
+            Tumis bawang hingga harum.
+
+Masukkan telur dan orak-arik.
+
+Tambahkan nasi dan kecap manis, aduk rata.
+
+Sajikan dengan acar dan kerupuk.
+        </item>
+        <item>
+            Rebus ayam hingga empuk, lalu suwir-suwir.
+
+Tumis bumbu halus hingga matang.
+
+Masukkan bumbu ke dalam kaldu ayam, didihkan.
+
+Sajikan dengan bihun, suwiran ayam, dan pelengkap.
+        </item>
+        <item>
+            Kocok mentega dan gula hingga lembut.
+
+Masukkan telur satu per satu.
+
+Tambahkan tepung dan chocolate chips, aduk rata.
+
+Panggang hingga berwarna keemasan.
+        </item>
+        <item>
+            Campur semua bahan kering.
+
+Tuang susu dan telur, aduk hingga rata.
+
+Panaskan wajan datar, tuang adonan.
+
+Masak hingga kedua sisi berwarna keemasan.
+        </item>
+        <item>
+            Panggang roti hingga renyah.
+
+Tumbuk alpukat dengan garam dan lada.
+
+Oleskan alpukat di atas roti.
+
+Tambahkan telur (mata sapi atau rebus) dan taburi chili flakes.
+        </item>
+    </string-array>
+
+    <string name="share_template">
+        Resep %1$s
+
+        Bahan:
+        %2$s
+
+        Cara Memasak:
+        %3$s
+    </string>
+    <string name="about">about</string>
+</resources>

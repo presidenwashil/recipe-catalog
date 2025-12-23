@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Plate / Dome base -->
+    <path
+        android:pathData="M24,66c0,-20 60,-20 60,0v4H24z"
+        android:fillColor="#D84315"/>
+
+    <!-- Food dome -->
+    <path
+        android:pathData="M54,28c-18,0 -30,14 -30,32h60C84,42 72,28 54,28z"
+        android:fillColor="#FF7043"/>
+
+    <!-- Handle on top -->
+    <path
+        android:pathData="M50,22h8v6h-8z"
+        android:fillColor="#8D4E2E"/>
+
+    <!-- Highlight -->
+    <path
+        android:pathData="M34,44c4,-6 10,-10 20,-10"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"/>
+
+</vector>
